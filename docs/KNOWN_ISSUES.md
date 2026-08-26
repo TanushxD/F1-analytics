@@ -59,3 +59,4 @@ The `KPI - Season Leader` worksheet was likely created via "Duplicate Sheet" fro
 - Pandas float/int mismatch breaking Hyper API insert — Day 7
 - Tableau Public unable to open `.hyper` files directly — Day 8
 - Scatter plot over-aggregation (Aggregate Measures toggle) — Day 8
+- Making Tableaue dashboards and page long dashboard -- Day 8
