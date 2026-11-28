@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Formula 1 2020 to 2024: Drivers, Teams, Races and Circuits</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#16205E;--surface:rgba(18,26,86,.68);--text:#fff;--muted:#D6DCFF;--line:rgba(255,255,255,.2);--red:#FF5C93;--yellow:#FFD166;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*{box-sizing:border-box}
+html{background:#1E3CAA;scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;color:var(--text);font:400 16px/1.6 Barlow,system-ui,sans-serif;background:linear-gradient(180deg,#1E3CAA 0%,#4C63D6 28%,#8F8CE3 55%,#E39BCB 80%,#FFAE9D 100%);background-attachment:fixed}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1;margin:0}
+h1{font-size:clamp(3.4rem,11vw,7.5rem);font-weight:900;background:linear-gradient(90deg,#fff,#FFD9EC 55%,#FFD166);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#fff;padding-bottom:.08em}
+h2{font-size:clamp(2rem,5vw,3rem);font-weight:900;margin-bottom:6px}
+h3{font-size:1.4rem;font-weight:700}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.kerb{height:12px;background:repeating-linear-gradient(90deg,var(--red) 0 28px,#fff 28px 56px)}
+nav{background:var(--surface);border-bottom:2px solid #fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+nav .wrap{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;padding-top:10px;padding-bottom:10px;font-weight:600}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.brand{display:flex;align-items:center;gap:8px;font:900 1.5rem "Big Shoulders Display",Impact,sans-serif;letter-spacing:.04em;margin-right:10px}
+.yrs{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.yr{padding:5px 12px;border:2px solid #fff;background:transparent;color:#fff;font:600 .95rem Barlow,sans-serif;cursor:pointer}
+.yr[aria-pressed="true"]{background:#fff;color:#16205E}
+.yr:focus-visible,a:focus-visible,.dc:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.hero{padding:44px 20px 10px}
+.hero p{max-width:60ch;font-size:1.15rem;color:var(--muted);margin:10px 0 0}
+.strip{position:relative;overflow:hidden;margin:20px 0 10px}
+.strip svg{display:block;width:100%;height:130px}
+.dash{animation:dash .5s linear infinite}@keyframes dash{to{stroke-dashoffset:-48}}
+section{padding:46px 0}
+.sub{color:var(--muted);max-width:64ch;margin:0 0 20px}
+.glass{background:var(--surface);border:2px solid #fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.kpi{padding:16px 18px;border-right:1px solid var(--line)}
+.kpi b{display:block;font:900 2.3rem "Big Shoulders Display",sans-serif;line-height:1}
+.kpi small{color:var(--muted)}
+.podium{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:20px}
+.pc{padding:18px;border-top:8px solid var(--c)}
+.pc .n{font:900 3rem "Big Shoulders Display",sans-serif;line-height:1;color:var(--c)}
+.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.dc{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:12px 14px;border-left:8px solid var(--c);cursor:pointer;text-align:left;color:inherit;font:inherit;width:100%}
+.dc[aria-pressed="true"]{background:rgba(255,209,102,.22);border-color:var(--yellow)}
+.dc small{color:var(--muted);display:block}
+.dc b{font-size:1.5rem;font-family:"Big Shoulders Display",sans-serif}
+.bd{position:relative;width:44px;height:44px;border-radius:50%;background:var(--c);color:#0B1038;display:grid;place-items:center;font:900 .95rem "Big Shoulders Display",sans-serif;overflow:hidden}
+.bd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chart{padding:16px}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:.9rem}
+.leg i{display:inline-block;width:18px;height:4px;vertical-align:middle;margin-right:6px}
+.tb{display:grid;grid-template-columns:minmax(110px,170px) 1fr 72px;gap:12px;align-items:center;margin:10px 0}
+.tb .t{height:20px;background:rgba(255,255,255,.12)}.tb .t i{display:block;height:100%;background:var(--c)}
+.tb span:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.rl{display:grid;gap:0}
+.rr{display:grid;grid-template-columns:44px minmax(150px,1.2fr) 2fr;gap:14px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:center}
+.rr:last-child{border-bottom:0}
+.rr .n{font:900 1.6rem "Big Shoulders Display",sans-serif;color:var(--yellow)}
+.rr small{color:var(--muted);display:block}
+.pd{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.95rem}
+.pd i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:6px}
+.cir{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;padding:20px;align-items:center}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin:14px 0}
+.facts div{padding:10px;border:1px solid var(--line);text-align:center}
+.facts b{display:block;font:900 1.7rem "Big Shoulders Display",sans-serif}
+.win{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--line)}
+footer{padding:30px 0 40px;border-top:1px solid var(--line);color:var(--muted)}
+.note{font-size:.9rem;color:var(--muted);margin-top:12px}
+@media(max-width:820px){.cir{grid-template-columns:1fr}.rr{grid-template-columns:36px 1fr}.rr .pd{grid-column:1/-1}.tb{grid-template-columns:100px 1fr 60px}}
+@media(prefers-reduced-motion:reduce){.dash{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="kerb"></div>
+<nav><div class="wrap"><a class="brand" href="#top"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="4" fill="#fff"/><g fill="#1E3CAA"><rect width="7" height="7"/><rect x="14" width="7" height="7"/><rect x="7" y="7" width="7" height="7"/><rect x="21" y="7" width="7" height="7"/><rect y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="7" y="21" width="7" height="7"/><rect x="21" y="21" width="7" height="7"/></g></svg>Gridline</a>
+<a href="#drivers">Drivers</a><a href="#points">Points</a><a href="#teams">Teams</a><a href="#races">Races</a><a href="#circuit">Circuit</a>
+<div class="yrs" id="yrs"></div></div></nav>
+
+<header class="wrap hero" id="top"><h1>Formula 1</h1><p id="tag">Drivers, teams, races and circuits, season by season.</p></header>
+<div class="strip" aria-hidden="true"><svg viewBox="0 0 1400 130" preserveAspectRatio="xMidYMid slice"><rect y="84" width="1400" height="46" fill="rgba(10,16,70,.62)"/><rect y="82" width="1400" height="4" fill="#fff" opacity=".85"/><line x1="0" x2="1400" y1="106" y2="106" stroke="#fff" stroke-width="3" stroke-dasharray="26 22" class="dash"/>
+<g><animateTransform attributeName="transform" type="translate" from="-320 0" to="1500 0" dur="7s" repeatCount="indefinite"/>
+<g stroke="#fff" stroke-linecap="round" opacity=".7"><line x1="-120" x2="-20" y1="52" y2="52" stroke-width="3"/><line x1="-170" x2="-30" y1="66" y2="66" stroke-width="2"/><line x1="-90" x2="-10" y1="78" y2="78" stroke-width="2"/></g>
+<g transform="translate(0,36)"><rect x="8" y="14" width="24" height="4" fill="#fff"/><rect x="18" y="16" width="3" height="22" fill="#fff"/><path d="M20 36L60 30L110 24L150 26L178 32L190 36L190 40L20 40Z" fill="#FFD166"/><path d="M100 24Q110 8 124 22" stroke="#fff" stroke-width="2.5" fill="none"/><circle cx="110" cy="20" r="7" fill="#FF5C93"/><rect x="176" y="38" width="30" height="4" fill="#fff"/>
+<g transform="translate(42,40)"><circle r="12" fill="#0B1038" stroke="#fff" stroke-width="2"/><g stroke="#fff" stroke-width="2"><line x1="-9" x2="9"/><line y1="-9" y2="9"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".35s" repeatCount="indefinite"/></g></g>
+<g transform="translate(165,42)"><circle r="10" fill="#0B1038" stroke="#fff" stroke-width="2"/><g stroke="#fff" stroke-width="2"><line x1="-7" x2="7"/><line y1="-7" y2="7"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".35s" repeatCount="indefinite"/></g></g></g></g></svg></div>
+
+<main class="wrap" id="app"></main>
+
+<section class="wrap" id="circuit">
+ <h2>Silverstone</h2>
+ <p class="sub">Home of the British Grand Prix. The map is a simplified schematic, not to scale.</p>
+ <div class="glass cir">
+  <svg viewBox="0 0 640 380" width="100%" role="img" aria-label="Simplified schematic of the Silverstone circuit with a car circling the track">
+   <path id="trk" d="M170 310L340 310C385 310 395 270 375 250C355 230 400 205 430 225C455 240 470 205 445 190C420 175 430 150 395 140L280 105C245 95 225 115 240 140C250 160 215 170 195 150C170 130 135 140 130 170C128 190 100 195 105 215C110 235 130 225 118 250L70 300C55 320 80 345 110 335C135 328 150 312 170 310Z" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="22" stroke-linejoin="round"/>
+   <use href="#trk" stroke="#fff" stroke-width="3" stroke-dasharray="2 10" fill="none"/>
+   <rect x="196" y="298" width="6" height="24" fill="#fff"/>
+   <g font-size="12" fill="#fff" font-family="Barlow,sans-serif"><text x="206" y="345">Start / finish</text><text x="390" y="312">Abbey</text><text x="455" y="248">Village</text><text x="470" y="200">The Loop</text><text x="300" y="92">Wellington Straight</text><text x="250" y="165">Luffield</text><text x="140" y="140">Copse</text><text x="10" y="215">Maggotts and Becketts</text><text x="6" y="285">Hangar Straight</text><text x="20" y="335">Stowe</text><text x="118" y="362">Club</text></g>
+   <circle r="7" fill="#FFD166" stroke="#16205E" stroke-width="2"><animateMotion dur="8s" repeatCount="indefinite" rotate="auto"><mpath href="#trk"/></animateMotion></circle>
+  </svg>
+  <div><div class="facts"><div><b>5.891</b><small>km per lap</small></div><div><b>52</b><small>race laps</small></div><div><b>18</b><small>corners</small></div></div>
+  <h3>Winners here</h3><div id="sw" style="margin-top:8px"></div></div>
+ </div>
+</section>
+
+<footer><div class="wrap">Formula 1 season analysis. <a href="https://github.com/TanushxD/F1-analytics" target="_blank" rel="noopener">Source code on GitHub</a>.</div></footer>
+
+<script>
+const $=s=>document.querySelector(s),F=window.F1;
+if(!F||!F.seasons){$("#app").innerHTML='<section><h2>Season data not found</h2><p class="sub">Run <code>python -m src.export_site_data</code> to create <code>docs/data.js</code>, then reload.</p></section>';}
+else{
+const TC={"Red Bull":"#3671C6","Mercedes":"#27F4D2","Ferrari":"#E8002D","McLaren":"#FF8000","Aston Martin":"#229971","Alpine F1 Team":"#2293D1","AlphaTauri":"#5E8FAA","Alfa Romeo":"#C92D4B","Haas F1 Team":"#B6BABD","Williams":"#37BEDD","Racing Point":"#F596C8","Renault":"#FFF500","RB F1 Team":"#6692FF","Sauber":"#52E252","Toro Rosso":"#469BFF"};
+const col=t=>TC[t]||"#B9C6FF",years=Object.keys(F.seasons).sort(),slug=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const code=n=>n.split(" ").pop().slice(0,3).toUpperCase(),fmt=n=>Number.isInteger(n)?n:n.toFixed(1);
+const badge=(n,t)=>`<span class="bd" style="--c:${col(t)}">${code(n)}<img src="img/drivers/${slug(n)}.png" alt="" onerror="this.remove()"></span>`;
+let yr=years[years.length-1],sel=null;
+$("#yrs").innerHTML=years.map(y=>`<button class="yr" data-y="${y}">${y}</button>`).join("");
+$("#yrs").addEventListener("click",e=>{const b=e.target.closest(".yr");if(b){yr=b.dataset.y;sel=null;draw()}});
+function chart(S){const P=S.progression,names=Object.keys(P),n=Math.max(...names.map(k=>P[k].length)),max=Math.max(...names.map(k=>P[k][P[k].length-1])),W=760,H=300,p=36,x=i=>p+i*(W-2*p)/Math.max(n-1,1),y=v=>H-p-v/max*(H-2*p),seen={};
+ const team=k=>(S.drivers.find(d=>d.name===k)||{}).team;
+ const lines=names.map(k=>{const t=team(k);seen[t]=(seen[t]||0)+1;const dim=sel&&sel!==k;return `<path d="${P[k].map((v,i)=>(i?"L":"M")+x(i)+","+y(v)).join("")}" fill="none" stroke="${col(t)}" stroke-width="${sel===k?5:3}" ${seen[t]>1?'stroke-dasharray="8 5"':""} opacity="${dim?.2:1}"/>`}).join("");
+ const grid=[0,.5,1].map(f=>`<line x1="${p}" x2="${W-p}" y1="${y(max*f)}" y2="${y(max*f)}" stroke="rgba(255,255,255,.2)"/><text x="4" y="${y(max*f)+4}" font-size="11" fill="#D6DCFF">${Math.round(max*f)}</text>`).join("");
+ const leg=names.map(k=>`<span><i style="background:${col(team(k))}"></i>${k}</span>`).join("");
+ return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Cumulative points by round for the top drivers">${grid}${lines}<text x="${W/2}" y="${H-6}" font-size="11" fill="#D6DCFF" text-anchor="middle">Race 1 to ${n}</text></svg><div class="leg">${leg}</div>`}
+function draw(){const S=F.seasons[yr],D=S.drivers,T=S.teams,R=S.races,win=new Set(R.map(r=>r.podium[0].driver)).size;
+ document.querySelectorAll(".yr").forEach(b=>b.setAttribute("aria-pressed",b.dataset.y===yr));
+ $("#tag").textContent=`${yr} season: ${R.length} races, ${D.length} drivers, ${T.length} teams.`;
+ const top=D.slice(0,3),mx=D[0].points,tm=T[0].points;
+ $("#app").innerHTML=`
+ <section id="overview"><h2>${yr} at a glance</h2><div class="glass kpis"><div class="kpi"><b>${R.length}</b><small>races</small></div><div class="kpi"><b>${win}</b><small>different winners</small></div><div class="kpi"><b>${D[0].wins}</b><small>wins by ${D[0].name}</small></div><div class="kpi"><b>${T[0].name}</b><small>top team, ${fmt(tm)} pts</small></div></div>
+ <div class="podium">${top.map((d,i)=>`<div class="glass pc" style="--c:${col(d.team)}"><div class="n">P${i+1}</div><h3>${d.name}</h3><small>${d.team}</small><p style="margin:8px 0 0"><b>${fmt(d.points)}</b> pts, ${d.wins} wins, ${d.podiums} podiums</p></div>`).join("")}</div></section>
+ <section id="drivers"><h2>Drivers</h2><p class="sub">Select a driver to highlight their season in the points chart.</p><div class="dg">${D.map((d,i)=>`<button class="glass dc" aria-pressed="${sel===d.name}" data-d="${d.name}" style="--c:${col(d.team)}">${badge(d.name,d.team)}<span><b>${d.name}</b><small>${i+1}. ${d.team}</small></span><span><b>${fmt(d.points)}</b></span></button>`).join("")}</div></section>
+ <section id="points"><h2>Points through the season</h2><p class="sub">Cumulative race points for the top eight drivers. Team-mates share a colour; the second driver is dashed.</p><div class="glass chart">${chart(S)}</div><p class="note">Points are from race results only; sprint-race points are not included.</p></section>
+ <section id="teams"><h2>Constructors</h2><div class="glass chart">${T.map(t=>`<div class="tb" style="--c:${col(t.name)}"><span>${t.name}</span><span class="t"><i style="width:${t.points/tm*100}%"></i></span><span>${fmt(t.points)}</span></div>`).join("")}</div></section>
+ <section id="races"><h2>Race by race</h2><div class="glass rl">${R.map(r=>`<div class="rr"><span class="n">${r.round}</span><span><b>${r.name}</b><small>${r.circuit}, ${r.date}</small></span><span class="pd">${r.podium.map((p,i)=>`<span><i style="--c:${col(p.team)}"></i>${i+1}. ${p.driver}</span>`).join("")}</span></div>`).join("")}</div></section>`;
+ $("#sw").innerHTML=years.map(y=>{const r=F.seasons[y].races.find(r=>/silverstone/i.test(r.circuit));return r?`<div class="win"><span>${y}</span><span>${r.podium[0].driver}</span></div>`:""}).join("")||"<small>No Silverstone races in this range.</small>";
+ document.querySelectorAll(".dc").forEach(b=>b.addEventListener("click",()=>{sel=sel===b.dataset.d?null:b.dataset.d;draw();document.querySelector("#points").scrollIntoView({behavior:"smooth"})}))}
+draw();}
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)document.querySelectorAll("svg").forEach(s=>s.pauseAnimations&&s.pauseAnimations());
+</script>
+</body>
+</html>
