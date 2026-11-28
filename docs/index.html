@@ -106,6 +106,7 @@ footer{padding:30px 0 40px;border-top:1px solid var(--line);color:var(--muted)}
 
 <footer><div class="wrap">Formula 1 season analysis. <a href="https://github.com/TanushxD/F1-analytics" target="_blank" rel="noopener">Source code on GitHub</a>.</div></footer>
 
+<script src="data.js"></script>
 <script>
 const $=s=>document.querySelector(s),F=window.F1;
 if(!F||!F.seasons){$("#app").innerHTML='<section><h2>Season data not found</h2><p class="sub">Run <code>python -m src.export_site_data</code> to create <code>docs/data.js</code>, then reload.</p></section>';}
